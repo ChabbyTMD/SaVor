@@ -2,6 +2,14 @@
 
 In this quick tutorial, we shall run SaVor to generate a union set of structural variants from a small set of Arabidopsis whole genome samples from NCBI.
 
+A tutorial video for setting up and running the workflow is available below;
+
+:::{iframe} https://www.youtube.com/embed/rF49KaolsiI
+:width: 100%
+:align: center
+
+:::
+
 For brevity, we shall use BAM files, their associated indices of 4 *Arabidopsis thaliana* and the TAIR10 reference sequence contained in the SaVor tutorial [Google Drive](https://drive.google.com/drive/folders/1ZZhS3nRH0XJbpVIZpgbx_NQjUkCvnI4U?usp=sharing) directory.
 
 This tutorial assumes you have;
