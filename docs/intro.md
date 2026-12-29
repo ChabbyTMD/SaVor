@@ -26,6 +26,14 @@ SaVor can additionally benchmark SV callset against ground truth sets that you p
 
 For a quick example on how to setup and execute the workflow, please follow the guide [here](savor_tutorial.md).
 
+## Workflow Setup and Configuration Video
+
+:::{iframe} https://www.youtube.com/embed/rF49KaolsiI
+:width: 100%
+:align: center
+
+:::
+
 ## User Guide
 
 For a more detailed user guide, you can jump straight in [here](prerequisites.md)
